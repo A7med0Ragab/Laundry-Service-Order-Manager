@@ -1,5 +1,5 @@
 [README.md.md](https://github.com/user-attachments/files/36249991/README.md.md)
-# Laundry Service Order Manager (#148)
+# Laundry Service Order Manager (#144)
 
 A C++ console-based order management system built for the **CS212 – Data Structures & Object-Oriented Programming** course (Section **7209** | Team **#148**). The system manages the complete lifecycle of laundry orders using core C++ standard libraries (`<iostream>` and `<string>`) with manual data structure implementations and no external STL containers.
 
